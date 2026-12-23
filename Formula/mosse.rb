@@ -2,15 +2,15 @@
 class Mosse < Formula
   desc "Mosse CLI — board, chat and knowledge from the terminal"
   homepage "https://github.com/Weavon-AI/mosse"
-  version "0.1.11"
+  version "0.1.12"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Weavon-AI/homebrew-tap/releases/download/v#{version}/mosse-darwin-arm64.tar.gz"
-      sha256 "507c3d94bbe355701749059d7a75045fca23a7d9686bb468ecab59ae777babc9"
+      sha256 "2e20b0710aa4ad5fece31da99404dccc6f8be6c26c6c10bcb2c867a33575eb93"
     else
       url "https://github.com/Weavon-AI/homebrew-tap/releases/download/v#{version}/mosse-darwin-x64.tar.gz"
-      sha256 "41840cdc3af14f2d7ffc5e9e3203c45a64724667024fedb9c8362abaa5712065"
+      sha256 "509bc26f2a5f71ee70c13f9d3550fd00710f804fe81b8091f250b079db7ea0c2"
     end
   end
 
